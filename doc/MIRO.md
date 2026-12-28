@@ -13,7 +13,7 @@ For each guideline, we describe the value of the field to report.
 | A.6 Methodological framework | Competency questions described in [1] and [2] |
 | B.1 Need | Reconciliation of pharmacogenomic knowledge units of various provenances, enabling further comparison |
 | B.2 Competition | SO-Pharm, PHARE, Genomic CDS, PO. Comparison in [2] |
-| B.3 Target audience | Bioinformaticians, knowledge engineers, clinical decision support systems. ANR _PractiKPharma_ project  (http://practikpharma.loria.fr) |
+| B.3 Target audience | Bioinformaticians, knowledge engineers, clinical decision support systems. Originally developed for the ANR _PractiKPharma_ project (http://practikpharma.loria.fr/) |
 | C.1 Scope and coverage | Representing, reconciling and tracing pharmacogenomic knowledge units.|
 | C.2 Development community | Adrien Coulet, Clément Jonquet, Pierre Monnin |
 | C.3 Communication | https://github.com/PGxKG/PGxO/issues |
@@ -38,7 +38,7 @@ For each guideline, we describe the value of the field to report.
 | G.2 Evaluation | Described in [1] and [2]  |
 | G.3 Example of use | Described in [1] and [2]. Instantiation example available in  https://raw.githubusercontent.com/PGxKG/PGxO/master/doc/pgxo_with_instances.owl |
 | G.4 Institutional endorsement | None |
-| G.5 Evidence of use | Used within the _PractiKPharma_ project (http://practikpharma.loria.fr/) |
+| G.5 Evidence of use | Originally used within the _PractiKPharma_ project (http://practikpharma.loria.fr/), and now used in PGxKG (formerly PGxLOD, https://github.com/PGxKG) |
 
 ## References
 

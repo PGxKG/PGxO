@@ -67,5 +67,7 @@ enabling further comparison. BMC Bioinformatics 20-S(4): 139:1-139:16 (2019).
 
 ## Acknowledgments
 
-PGxO is supported by the *PractiKPharma* project (http://practikpharma.loria.fr/),
+PGxO was originally supported by the *PractiKPharma* project (http://practikpharma.loria.fr/),
 funded by the French National Research Agency (ANR) under grant ANR-15-CE23-0028.
+It is now maintained by permanent members of the Inria [WIMMICS](https://team.inria.fr/wimmics/)
+and [HeKA](https://team.inria.fr/heka/) teams.
