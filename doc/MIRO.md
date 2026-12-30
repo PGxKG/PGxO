@@ -31,7 +31,7 @@ For each guideline, we describe the value of the field to report.
 | E.9 Ontology relationships | We use 'part of' and 'has part' from BFO, 'depends on' from RO, and 'is about' from IAO. We defined 40 new relationships. |
 | E.10 Axiom patterns | None |
 | E.11 Dereferenceable IRIs | IRIs are dereferenceable to http://ns.inria.fr/pgxo/. Preferred prefix is ``pgxo``. |
-| F.1 Sustainability plan | The ontology was originally supported by the _PractiKPharma_ project (http://practikpharma.loria.fr/), and is now maintained by permanent members of the Inria WIMMICS (https://team.inria.fr/wimmics/) and HeKA (https://team.inria.fr/heka/) teams. Ontology is released at http://ns.inria.fr/pgxo/ and on the NCBO BioPortal. |
+| F.1 Sustainability plan | The ontology was originally supported by the _PractiKPharma_ project (http://practikpharma.loria.fr/), funded by the French National Research Agency (ANR) under grant ANR-15-CE23-0028. It is now maintained by permanent members of the Inria WIMMICS (https://team.inria.fr/wimmics/) and HeKA (https://team.inria.fr/heka/) teams. Pierre Monnin (https://pmonnin.github.io) is supported by the French government through the France 2030 investment plan managed by the National Research Agency (ANR), as part of the Initiative of Excellence Université Côte d'Azur under reference number ANR-15-IDEX-01. Ontology is released at http://ns.inria.fr/pgxo/ and on the NCBO BioPortal. |
 | F.2 Entity deprecation strategy | None |
 | F.3 Versioning policy | None |
 | G.1 Testing | Described in [1] and [2] |
