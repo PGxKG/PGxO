@@ -1,0 +1,33 @@
+name: RDF syntax
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  parse:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install rdflib==7.6.0
+      - name: Parse all the RDF files
+        shell: python
+        run: |
+          import pathlib, sys
+          import rdflib
+
+          extensions = {".owl", ".ttl", ".nt", ".jsonld"}
+          files = sorted(f for f in pathlib.Path(".").rglob("*") if f.suffix in extensions)
+          errors = 0
+          for f in files:
+              try:
+                  print(f"OK    {f}: {len(rdflib.Graph().parse(f))} triples")
+              except Exception as e:
+                  errors += 1
+                  print(f"ERROR {f}: {e}")
+          sys.exit(errors > 0 or not files)
